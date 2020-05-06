@@ -27,7 +27,7 @@ this page
 | holiday break | 2020-06-01 |                                | holiday break |
 | Chapter 8     | 2020-06-15 | Franziska                      | Chapter 8     |
 | Chapter 9     | 2020-06-22 | Manuel + Lars                  | Chapter 9     |
-| Chapter 10    | 2020-06-29 | Toni + Alicia (Part 1, Alicia) | Chapter 10    |
+| Chapter 10    | 2020-06-29 | Toni + Alicia (Part 2, Alicia) | Chapter 10    |
 
 
 
