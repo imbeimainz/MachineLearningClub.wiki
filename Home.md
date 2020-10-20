@@ -1,4 +1,4 @@
-Welcome to the IMBEIbookclub wiki!
+Welcome to the MachineLearningClub wiki!
 
 ## Details
 
@@ -35,4 +35,4 @@ this page
 
 Then, take the content of the generated `wiki_schedule.md` file and
 replace the content of the Wiki at
-<https://github.com/imbeimainz/IMBEIbookclub/wiki>
+<https://github.com/imbeimainz/MachineLearningClub/wiki>
