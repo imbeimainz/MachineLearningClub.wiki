@@ -11,8 +11,8 @@ Each meeting will be focused on a particular chapter, or a part thereof.
 |:-----------------------|:-----------|:------------------------------|
 | Chapter 1 + Appendix A | 2020-11-16 | Markus Schepers               |
 | Chapter 2              | 2020-11-23 | Markus Brugger                |
-| Chapter 3              | 2020-11-30 | Federico Marini + ??          |
-| Chapter 3              | 2020-12-DD | Federico Marini + ??          |
+| Chapter 3              | 2020-11-30 |                               |
+| Chapter 3              | 2020-12-DD |                               |
 | Chapter 4              | 2020-12-DD | Philipp Mildenberger + Rex Ha |
 | Chapter 4              | 2020-12-DD | Philipp Mildenberger + Rex Ha |
 | Chapter 5              | 2021-MM-DD |                               |
