@@ -10,7 +10,7 @@ Each meeting will be focused on a particular chapter, or a part thereof.
 | Sections               | Date       | Presenter                     |
 |:-----------------------|:-----------|:------------------------------|
 | Chapter 1 + Appendix A | 2020-11-16 | Markus Schepers               |
-| Chapter 2              | 2020-11-23 | Markus Brugger                |
+| Chapter 2              | 2020-11-23 | Markus Brugger?               |
 | Chapter 3              | 2020-11-30 |                               |
 | Chapter 3              | 2020-12-DD |                               |
 | Chapter 4              | 2020-12-DD | Philipp Mildenberger + Rex Ha |
